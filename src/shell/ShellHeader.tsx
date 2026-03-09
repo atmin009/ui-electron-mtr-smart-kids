@@ -17,6 +17,7 @@ export default function ShellHeader() {
             ← หน้าหลัก
           </Link>
         )}
+        <img src="/logo.png" alt="Media Smart Kids" className="h-8 sm:h-9" />
         <h1 className="text-lg font-semibold tracking-tight text-kids-ink sm:text-xl">
           Media Smart Kids
         </h1>

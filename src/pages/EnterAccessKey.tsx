@@ -21,6 +21,9 @@ export default function EnterAccessKey() {
     <div className="flex min-h-screen min-h-dvh w-full items-center justify-center bg-kids-cream p-4 sm:p-6">
       <div className="w-full max-w-sm sm:max-w-md">
         <div className="rounded-xl bg-kids-surface p-6 shadow-kids sm:p-8">
+          <div className="mb-4 flex justify-center sm:mb-5">
+            <img src="/logo.png" alt="Media Smart Kids" className="h-16 sm:h-20" />
+          </div>
           <h1 className="mb-1 text-center text-xl font-semibold text-kids-ink sm:text-2xl">
             Media Smart Kids
           </h1>
@@ -60,9 +63,6 @@ export default function EnterAccessKey() {
             </button>
           </form>
 
-          <p className="mt-5 text-center text-xs text-kids-inkSoft sm:text-sm">
-            ตัวอย่าง: MTR-2024-DEMO, MTR-ADMIN-001
-          </p>
         </div>
       </div>
     </div>
